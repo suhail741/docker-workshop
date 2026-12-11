@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+echo "*.parquet" >> .gitignore
+
+.terraform/
+*.tfstate
+*.tfstate.*
